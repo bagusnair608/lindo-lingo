@@ -123,3 +123,4 @@ Use **File > Export** to produce a `.llpack` file, copy it to the other machine,
 Lindo Lingo is a product of Lindo Software. Windows is a trademark of Microsoft Corporation. Feature names, menus, and file formats described here reflect the current release and may differ in earlier or later versions.
 
 <!-- m:960a17b091 -->
+
